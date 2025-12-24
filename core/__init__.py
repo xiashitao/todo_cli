@@ -1,5 +1,4 @@
-from .manager import manage
+from .manager import CLIController
+from .storage import Storage
 
-# from storage import *
-
-__all__ = ["manage"]
+__all__ = ["CLIController", "Storage"]
