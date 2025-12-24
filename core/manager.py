@@ -10,8 +10,8 @@ def solve(command, value):
         if not value:
             raise ValueError("value must to be support")
         try:
-            int_value = int(value)
-            print("int_value", int_value)
+            done_id = int(value)
+            print("int_value", done_id)
         except Exception as e:
             raise ValueError(f"value must be int str,{e}")
 
